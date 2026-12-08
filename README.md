@@ -82,7 +82,7 @@ np --backend libre deathspawn
 ```
 
 **Example Output:**
-> ♫ **deathspawn** (*listenbrainz*) is now playing: **Dogs** by **Pink Floyd** from the album *Animals* ♥ (Plays: 14) (Tags: *progressive rock*, *classic rock*) https://music.youtube.com/watch?v=...
+> ♫ **deathspawn** (*listenbrainz*) is now playing: **Dogs** by **Pink Floyd** from the album *Animals* ♥ (Plays: 14) (Tags: *progressive rock*, *classic rock*) https://music.youtube.com/watch?v=example123
 
 ### `profile [--backend <libre|listenbrainz|lastfm>] [<[backend:]username>]`
 Displays lifetime listen count, current month listen count, top artists of the month, and all-time favorite artists.
